@@ -341,9 +341,26 @@ Run unit tests:
 pytest
 
 --------------------------------------------------------------------------------
-## Result/Output:
 
+## Result / Output
 
+### Streamlit Frontend
+
+Production-style AI assistant interface for uploading industrial documents and performing contextual question answering using Retrieval-Augmented Generation (RAG).
+
+<p align="center">
+  <img src="assets/streamlit-ui.png" width="1000">
+</p>
+
+---
+
+### Swagger API Documentation
+
+Interactive FastAPI Swagger documentation showcasing production-ready REST API endpoints for document ingestion, querying, and health monitoring.
+
+<p align="center">
+  <img src="assets/swagger-api.png" width="1000">
+</p>
 --------------------------------------------------------------------------------
 
 ## Current Limitations
