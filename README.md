@@ -108,6 +108,7 @@ Language           : Python 3.11
 
 ## Project Structure
 
+```text
 industrial-maintenance-copilot/
 │
 ├── app/
@@ -116,6 +117,7 @@ industrial-maintenance-copilot/
 │   │   │   ├── ask.py
 │   │   │   ├── upload.py
 │   │   │   └── health.py
+│   │   │
 │   │   └── dependencies.py
 │   │
 │   ├── core/
@@ -140,13 +142,22 @@ industrial-maintenance-copilot/
 ├── data/
 ├── vector_db/
 ├── tests/
+│   ├── test_api.py
+│   └── test_rag.py
+│
 ├── frontend/
+│   └── streamlit_app.py
+│
+├── assets/
+│   ├── streamlit-ui.png
+│   └── swagger-api.png
+│
 ├── Dockerfile
 ├── docker-compose.yml
 ├── requirements.txt
 ├── README.md
 └── .env
-
+```
 --------------------------------------------------------------------------------
 
 ## API Endpoints
